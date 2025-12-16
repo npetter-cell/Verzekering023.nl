@@ -1,7 +1,3 @@
-// verzekering023.nl – VOLLEDIGE PRODUCTIEKLARE UITWERKING
-// Next.js (pages router) + Tailwind CSS
-// Onafhankelijk verzekeringsadvies | Hoofddorp | 023-regio
-
 // =============================
 // PROJECTSTRUCTUUR
 // =============================
